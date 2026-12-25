@@ -6,7 +6,7 @@ on:
 jobs:
   build:
     runs-on: windows-latest
-    timeout-minutes: 360
+    timeout-minutes: 420
 
     steps:
       - name: 1. Enable Remote Desktop & Firewall
@@ -41,11 +41,11 @@ jobs:
           
           Write-Host ""
           Write-Host "==================================================" -ForegroundColor Green
-          Write-Host "  >>> RDP SERVER IS READY! <<<" -ForegroundColor Cyan
-          Write-Host "  Tailscale IP : $ts_ip" -ForegroundColor Yellow
-          Write-Host "  Username     : NvdAdmin" -ForegroundColor Yellow
-          Write-Host "  Password     : P@ssw0rd1qazXSW@#" -ForegroundColor Yellow
-          Write-Host "  >> Open mstsc and connect to: $ts_ip" -ForegroundColor Magenta
+          Write-Host "  >>> سرورت آماده شد مشتی! <<<" -ForegroundColor Cyan
+          Write-Host "  Tailscale آیپی : $ts_ip" -ForegroundColor Yellow
+          Write-Host "  یوزرنیمت     : NvdAdmin" -ForegroundColor Yellow
+          Write-Host "  اینم رمزت    : P@ssw0rd1qazXSW@#" -ForegroundColor Yellow
+          Write-Host "  >> mstsc رو واکن بعد به این وصل شو: $ts_ip" -ForegroundColor Magenta
           Write-Host "==================================================" -ForegroundColor Green
 
       - name: 4. Keep Server Alive (48 Hours)
